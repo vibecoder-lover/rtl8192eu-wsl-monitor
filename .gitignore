@@ -1,0 +1,13 @@
+*.ko
+*.o
+*.mod
+*.mod.c
+*.cmd
+*.symvers
+*.order
+*.patch
+rtl8192eu_fw.h
+tools/inject
+tools/capture
+__pycache__/
+*.pyc
